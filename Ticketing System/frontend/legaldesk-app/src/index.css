@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ant Design overrides */
+.ant-layout {
+  min-height: 100vh;
+}
+
+.ant-layout-sider {
+  background: #fff;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Table row hover effect */
+.ant-table-tbody > tr:hover > td {
+  background: #e6f7ff !important;
+}
+
+/* Card hover effect */
+.ant-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Status tag styles */
+.status-overdue {
+  color: #ff4d4f;
+  font-weight: 500;
+}
+
+/* Print styles */
+@media print {
+  .ant-layout-sider,
+  .ant-layout-header {
+    display: none !important;
+  }
+
+  .ant-layout-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+/* ===== Ticket Create Page - Description Editor Height (15 lines) ===== */
+.ticket-create-description .ql-container {
+  min-height: 330px;
+}
+
+.ticket-create-description .ql-editor {
+  min-height: 330px;
+}
+
+/* ===== Approval Email Editor ===== */
+.approval-email-editor .ql-container {
+  min-height: 240px;
+  font-size: 14px;
+}
+
+.approval-email-editor .ql-editor {
+  min-height: 240px;
+}
+
+/* ===== Ticket Detail Page Modernization ===== */
+
+/* Header button hover effects */
+.header-back-btn:hover {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.3) !important;
+  color: #fff !important;
+}
+
+.header-action-btn:hover {
+  background: rgba(255, 255, 255, 0.2) !important;
+  border-color: rgba(255, 255, 255, 0.35) !important;
+}
+
+/* Conversation item hover */
+.conversation-item {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.conversation-item:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+  transform: translateY(-1px);
+}
+
+/* Attachment card hover */
+.attachment-card {
+  transition: all 0.2s ease;
+}
+
+.attachment-card:hover {
+  border-color: #91caff !important;
+  background: #f0f9ff !important;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.12) !important;
+}
+
+/* Ticket description HTML content styling */
+.ticket-description-content p {
+  margin-bottom: 8px;
+}
+
+.ticket-description-content img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.ticket-description-content a {
+  color: #1890ff;
+  text-decoration: none;
+}
+
+.ticket-description-content a:hover {
+  text-decoration: underline;
+}
+
+.ticket-description-content table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 8px 0;
+}
+
+.ticket-description-content table td,
+.ticket-description-content table th {
+  border: 1px solid #e2e8f0;
+  padding: 8px 12px;
+}
+
+.ticket-description-content blockquote {
+  border-left: 3px solid #e2e8f0;
+  padding-left: 16px;
+  margin-left: 0;
+  color: #64748b;
+}
+
+/* Scope card hover for ticket detail page only */
+.ticket-detail-page .ant-card {
+  transition: box-shadow 0.2s ease;
+}
